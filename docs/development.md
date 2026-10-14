@@ -701,3 +701,9 @@ rendered at the initial full width before the square layout settled, so revisiti
 that cover at square dimensions correctly required another upload. The test now
 settles its initial dimensions before measuring reuse; its explicit resize and
 image-ID cleanup assertions remain. No artwork renderer changes were needed.
+
+Final verification: all 110 tests pass. Ruff lint/format checks and source/wheel
+builds pass. Generated app previews were inspected at 120 × 36 and 80 × 24; the
+palette control and save actions remain visible, and the smaller view scrolls to
+the remaining options. These are headless layout checks, not a physical-terminal
+confirmation or a manual listening check.
